@@ -1,20 +1,38 @@
-# Welcome to your Lovable project
+# Welcome to your project
 
-## Project info
+What the Project is About
 
-**URL**: https://lovable.dev/projects/82dde7ad-88fa-4743-af66-80f55462281d
+Name: SustainabilityScoring
 
-## How can I edit this code?
+Goal: To give companies an honest and transparent environmental rating (called ESG: Environmental, Social, Governance) using blockchain so no one can cheat or manipulate the data.
 
-There are several ways of editing your application.
+How It Works
 
-**Use Lovable**
+Companies submit real data like:
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/82dde7ad-88fa-4743-af66-80f55462281d) and start prompting.
+Carbon emissions
 
-Changes made via Lovable will be committed automatically to this repo.
+Renewable energy usage
 
-**Use your preferred IDE**
+Waste recycling percentages
+
+The system calculates a score automatically using smart contracts on blockchain.
+
+This score is public, verifiable, and cannot be changed (because blockchain is tamper-proof).
+
+Everyone—investors, consumers, regulators—can see it and trust it.
+
+Main Goals of the Project
+
+Stop Greenwashing: No false environmental claims—every claim must be backed by real data on blockchain.
+
+Standardize Metrics: Same scoring rules for all industries.
+
+Democratize Data: Anyone can check scores for free.
+
+Encourage Sustainability: Companies get better scores only if they truly improve their environment impact.
+
+Build Trust: Public, transparent scores bring honesty to corporate commitments.
 
 If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
 
@@ -60,14 +78,3 @@ This project is built with:
 - shadcn-ui
 - Tailwind CSS
 
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/82dde7ad-88fa-4743-af66-80f55462281d) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
